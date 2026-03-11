@@ -1,2 +1,5 @@
-# random-fact-2026-03-11T06-22-08.830Z-626random-fact-2026-03-11T06-22-08.830Z-626
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+The word "comet" comes from the Greek word "kometes" meaning long hair and referring to the tail
+
+*Generated on 2026-03-11T06:22:10.249Z*
